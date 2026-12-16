@@ -7,7 +7,7 @@
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
     "db:init": "wrangler d1 execute gesf-db --local --file=init/schema.sql",
-    "test": "node --experimental-strip-types --test test/*.test.ts"
+    "test": "tsx --import ./test/css-loader.mjs --test test/*.test.ts"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20260101.0",
