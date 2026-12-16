@@ -1,3 +1,4 @@
 .wrangler
 DESIGN.md
 node_modules
+.dev.vars
