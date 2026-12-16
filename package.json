@@ -14,5 +14,8 @@
     "@types/node": "^26.6.12",
     "typescript": "^5.9.3",
     "wrangler": "^4.50.0"
+  },
+  "dependencies": {
+    "hono": "^5.0.3"
   }
 }
