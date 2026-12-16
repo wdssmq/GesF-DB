@@ -8,4 +8,4 @@ export interface KV {
     get(key: string, type: 'json'): Promise<unknown>
     put(key: string, value: string): Promise<void>
 }
-export interface Env { DB: D1; STATE: KV; TOKEN: string }
+export interface Env { DB: D1; STATE: KV; DB_TOKEN: string }

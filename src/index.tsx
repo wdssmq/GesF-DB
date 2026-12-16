@@ -11,8 +11,8 @@ const app = new Hono<{ Bindings: Env }>()
 app.use('*', async (c, next) => {
     c.header('Access-Control-Allow-Origin', '*')
     if (c.req.method === 'GET') return next()
-    if (!c.env.TOKEN) return c.json({ ok: false, msg: 'server token not configured' }, 500)
-    if (c.req.header('Authorization') !== `Bearer ${c.env.TOKEN}`) {
+    if (!c.env.DB_TOKEN) return c.json({ ok: false, msg: 'server token not configured' }, 500)
+    if (c.req.header('Authorization') !== `Bearer ${c.env.DB_TOKEN}`) {
         return c.json({ ok: false, msg: 'unauthorized' }, 401)
     }
     return next()

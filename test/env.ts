@@ -70,7 +70,7 @@ export function createEnv(token = 'test-token') {
             async get(key: string) { return kv.has(key) ? kv.get(key) : null },
             async put(key: string, value: string) { kv.set(key, JSON.parse(value)) },
         },
-        TOKEN: token,
+        DB_TOKEN: token,
     }
     return { env: env as never, sources, entries, metrics, token }
 }

@@ -30,14 +30,14 @@ wrangler d1 execute gesf-db --remote --file=init/schema.sql
 
 ### 设置 Secrets 变量
 
-写接口需要 `TOKEN`，本地在 `.dev.vars` 中设置，线上用 secret 注入：
+写接口需要 `DB_TOKEN`，本地在 `.dev.vars` 中设置，线上用 secret 注入：
 
 ```
-TOKEN = xxx
+DB_TOKEN = xxx
 ```
 
 ```
-wrangler secret put TOKEN
+wrangler secret put DB_TOKEN
 wrangler secret list
 ```
 
