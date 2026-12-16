@@ -15,5 +15,5 @@ database_id = "fc07594e-66a6-438d-ad50-814ff08e3fba"
 
 [[kv_namespaces]]
 binding = "STATE"
-id = "REPLACE_WITH_KV_ID"
-preview_id = "REPLACE_WITH_KV_PREVIEW_ID"
+id = "d5c116af444c4798a7221538ec324861"
+preview_id = "PREVIEW_ID_FOR_STATE"
